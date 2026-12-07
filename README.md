@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am a 3rd year undergraduate in the Department of Physics, IIT Kanpur and am passionate about physics in general and relativity and quantum mechanics in particular. I am currently seeking international internship positions for Summer 2027. 
 <!--
 **Satyaki-Banerjee/Satyaki-Banerjee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
